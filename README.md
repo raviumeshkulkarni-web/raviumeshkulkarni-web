@@ -9,9 +9,7 @@
 Independent builder working on voice-first productivity software and approval-gated AI agents.
 Interested in applied AI, systems thinking, and local-first developer tools.
 
-### Selected Projects
-
-| Project | Stack | Description |
+| Software | Stack | Description |
 | :--- | :--- | :--- |
 | **[Fluence-Desktop](https://github.com/raviumeshkulkarni-web/Fluence-Desktop)** | Rust, Tauri, React/TS | Privacy-first, system-wide voice transcription app for Windows. |
 | **[Fluence-Android](https://github.com/raviumeshkulkarni-web/Fluence-Android)** | Kotlin, Jetpack Compose | AI-powered Android voice typing and capture app. |
