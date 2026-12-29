@@ -1,0 +1,29 @@
+<svg width="350" height="175" viewBox="0 0 350 175" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Most Used Languages">
+  <title>Most Used Languages</title>
+  <style>
+    .header { font: 600 17px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #58a6ff; }
+    .label { font: 500 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #c9d1d9; }
+    .pct { font: 400 11.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #8b949e; font-variant-numeric: tabular-nums; }
+  </style>
+
+  <!-- Title -->
+  <text x="18" y="30" class="header">Most Used Languages</text>
+
+  <!-- Legend -->
+  <g transform="translate(18, 52)">
+    <g transform="translate(0, 0)"><circle cx="5" cy="7" r="4.5" fill="#A97BFF"/><text x="16" y="11" class="label">Kotlin <tspan class="pct">46.1%</tspan></text></g>
+    <g transform="translate(0, 23)"><circle cx="5" cy="7" r="4.5" fill="#dea584"/><text x="16" y="11" class="label">Rust <tspan class="pct">30.0%</tspan></text></g>
+    <g transform="translate(0, 46)"><circle cx="5" cy="7" r="4.5" fill="#3178c6"/><text x="16" y="11" class="label">TypeScript <tspan class="pct">11.8%</tspan></text></g>
+    <g transform="translate(0, 69)"><circle cx="5" cy="7" r="4.5" fill="#f1e05a"/><text x="16" y="11" class="label">JavaScript <tspan class="pct">6.4%</tspan></text></g>
+    <g transform="translate(0, 92)"><circle cx="5" cy="7" r="4.5" fill="#663399"/><text x="16" y="11" class="label">CSS <tspan class="pct">5.7%</tspan></text></g>
+  </g>
+
+  <!-- Donut chart -->
+  <g transform="translate(262, 100)">
+    <circle cx="0" cy="0" r="44" fill="none" stroke="#A97BFF" stroke-width="13" stroke-dasharray="127.36 276.46" stroke-dashoffset="0.00" transform="rotate(-90)"/>
+    <circle cx="0" cy="0" r="44" fill="none" stroke="#dea584" stroke-width="13" stroke-dasharray="82.89 276.46" stroke-dashoffset="-127.36" transform="rotate(-90)"/>
+    <circle cx="0" cy="0" r="44" fill="none" stroke="#3178c6" stroke-width="13" stroke-dasharray="32.49 276.46" stroke-dashoffset="-210.25" transform="rotate(-90)"/>
+    <circle cx="0" cy="0" r="44" fill="none" stroke="#f1e05a" stroke-width="13" stroke-dasharray="17.83 276.46" stroke-dashoffset="-242.74" transform="rotate(-90)"/>
+    <circle cx="0" cy="0" r="44" fill="none" stroke="#663399" stroke-width="13" stroke-dasharray="15.89 276.46" stroke-dashoffset="-260.57" transform="rotate(-90)"/>
+  </g>
+</svg>
