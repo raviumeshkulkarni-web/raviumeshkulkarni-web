@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://fluence-official-website.vercel.app">
+  <a href="https://fluence-official.vercel.app/">
     <img src="assets/fluence-banner.png" alt="Fluence: Crystallize your cognition at the speed of thought" width="100%">
   </a>
 </p>
@@ -40,4 +40,4 @@ Also working with: RAG, Agentic Workflows, Arize Phoenix
 
 ### Connect
 
-[LinkedIn](https://www.linkedin.com/in/ravi-u-kulkarni/) · [Fluence](https://fluence-official-website.vercel.app)
+[LinkedIn](https://www.linkedin.com/in/ravi-u-kulkarni/) · [Fluence](https://fluence-official.vercel.app/)
