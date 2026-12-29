@@ -16,7 +16,7 @@ Interested in applied AI, systems thinking, and local-first developer tools.
 | **[Fluence-Desktop](https://github.com/raviumeshkulkarni-web/Fluence-Desktop)** | Rust, Tauri, React/TS | Privacy-first, system-wide voice transcription app for Windows. |
 | **[Fluence-Android](https://github.com/raviumeshkulkarni-web/Fluence-Android)** | Kotlin, Jetpack Compose | AI-powered Android voice typing and capture app. |
 | **[AgentXL](https://github.com/raviumeshkulkarni-web/AgentXL)** | TypeScript | Approval-gated, zero-server AI agent for Microsoft Excel compatible with any OpenAI-style API. |
-| **[Fluence Capture](https://fluence-official.vercel.app/)** (Closed source) | Kotlin, Tauri, React/TS | Voice-first Markdown note-taking app built for local-first workflows. |
+| **[Fluence Capture](https://fluence-web-pi.vercel.app/)** (Closed source) | Kotlin, Tauri, React/TS | Voice-first Markdown note-taking app built for local-first workflows. |
 
 ### Core Stack
 
