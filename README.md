@@ -20,16 +20,21 @@ Interested in applied AI, systems thinking, and local-first developer tools.
 ### Core Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,ts,rust,kotlin,postgres,supabase,react,tauri,fastapi,docker,git,linux&theme=dark" alt="Python, TypeScript, Rust, Kotlin, PostgreSQL, Supabase, React, Tauri, FastAPI, Docker, Git, Linux" />
+  <img src="https://skillicons.dev/icons?i=py,ts,rust,kotlin,postgres,supabase,react,tauri,fastapi,docker,git&theme=dark" alt="Python, TypeScript, Rust, Kotlin, PostgreSQL, Supabase, React, Tauri, FastAPI, Docker, Git" />
+  <br />
+  <img src="assets/icon-numpy.svg" width="48" height="48" alt="NumPy" />&nbsp;
+  <img src="assets/icon-pandas.svg" width="48" height="48" alt="Pandas" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=sklearn&theme=dark" width="48" height="48" alt="scikit-learn" />&nbsp;
+  <img src="assets/icon-shadcn.svg" width="48" height="48" alt="shadcn/ui" />
 </p>
 
-Also working with: NumPy, Pandas, RAG, Agentic Workflows, Arize Phoenix
+Also working with: RAG, Agentic Workflows, Arize Phoenix
 
 ### GitHub Stats
 
 <p align="center">
   <img src="assets/stats-card.svg" alt="Ravi's GitHub Stats" height="170" />
-  &nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="assets/top-langs.svg" alt="Most Used Languages" height="170" />
 </p>
 
