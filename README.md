@@ -19,31 +19,18 @@ Interested in applied AI, systems thinking, and local-first developer tools.
 
 ### Core Stack
 
-**Languages**
-<p>
-  <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Rust-161b22?style=flat-square&logo=rust&logoColor=E2E2E2" alt="Rust" />
-  <img src="https://img.shields.io/badge/Kotlin-161b22?style=flat-square&logo=kotlin&logoColor=7F52FF" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,ts,rust,kotlin,postgres,supabase,react,tauri,fastapi,docker,git,linux&theme=dark" alt="Python, TypeScript, Rust, Kotlin, PostgreSQL, Supabase, React, Tauri, FastAPI, Docker, Git, Linux" />
 </p>
 
-**AI & Data**
-<p>
-  <img src="https://img.shields.io/badge/NumPy-161b22?style=flat-square&logo=numpy&logoColor=4DABCF" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Pandas-161b22?style=flat-square&logo=pandas&logoColor=E2E2E2" alt="Pandas" />
-  <img src="https://img.shields.io/badge/Supabase-161b22?style=flat-square&logo=supabase&logoColor=3ECF8E" alt="Supabase" />
-  <img src="https://img.shields.io/badge/RAG-161b22?style=flat-square" alt="RAG" />
-  <img src="https://img.shields.io/badge/Agentic%20Workflows-161b22?style=flat-square" alt="Agentic Workflows" />
-  <img src="https://img.shields.io/badge/Arize%20Phoenix-161b22?style=flat-square" alt="Arize Phoenix" />
-</p>
+Also working with: NumPy, Pandas, RAG, Agentic Workflows, Arize Phoenix
 
-**Systems & UI**
-<p>
-  <img src="https://img.shields.io/badge/Tauri-161b22?style=flat-square&logo=tauri&logoColor=24C8DB" alt="Tauri" />
-  <img src="https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/FastAPI-161b22?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
+### GitHub Stats
+
+<p align="center">
+  <img src="assets/stats-card.svg" alt="Ravi's GitHub Stats" height="170" />
+  &nbsp;&nbsp;
+  <img src="assets/top-langs.svg" alt="Most Used Languages" height="170" />
 </p>
 
 ### Connect
